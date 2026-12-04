@@ -8,7 +8,7 @@
 
 - 工作目錄：`D:\\antigravity OS\\codex_台灣大AI苗圃_20261201`
 - 預設分支：`main`
-- GitHub 儲存庫：公開；建立後在此補上網址。
+- GitHub 儲存庫：公開；https://github.com/eduworksmart-boop/codex-twm-ai-nursery-20261201
 
 ## 專案駕駛艙
 
